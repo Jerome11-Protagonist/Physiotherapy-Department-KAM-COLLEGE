@@ -1,0 +1,6 @@
+{
+  "name": "PhysioAssess CA — Physiotherapy Continuous Assessment",
+  "description": "Mobile-first, installable Continuous Assessment system for an Ordinary Diploma Physiotherapy Department with auto-marked quizzes, rubrics, OSCE practicals, and module gradebooks.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
